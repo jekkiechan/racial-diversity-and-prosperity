@@ -6,7 +6,9 @@ Wisconsin–Madison, 2017.**
 
 By Tanapat R., Byung Jun Bae, and Somsakul Somboon.
 
-![Diversity index across US counties](figures/diversity_index_map.jpeg)
+<p align="center">
+  <img src="figures/diversity_index_map.jpeg" alt="Diversity index across US counties" width="500">
+</p>
 
 ## Research question
 
