@@ -1,0 +1,9 @@
+# R session artifacts
+.Rdata
+.RData
+.Rhistory
+.Rproj.user/
+*.Rproj
+
+# macOS
+.DS_Store
