@@ -80,7 +80,7 @@ install.packages(c("tidyr", "stringr", "dplyr", "choroplethr", "blscrapeR", "car
 Run from the repository root so the relative `data/` paths resolve:
 
 ```r
-setwd("/path/to/stat333-racial-diversity-prosperity")
+setwd("/path/to/racial-diversity-and-prosperity")
 source("R/diversity_wage_regression.R")   # fits wage_reg_urban / wage_reg_rural; summaries in sum_u / sum_r
 source("R/choropleth_maps.R")             # renders the county maps
 ```
